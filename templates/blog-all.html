@@ -27,7 +27,7 @@
   <ul class="blog-index">
   {% for post in this.parent.pagination.items.filter((F._model=='blogpost')) %}
     <li>
-      <a href="{{ post|url }}">{{ post.title }}</a> — by {{ bag('authors.' + post.author + '.name') }} on {{ post.date|dateformat }}
+      <a href="{{ post|url }}">{{ post.title }}</a> — {%- set authors = post.author.split(',') %} by {{ bag('authors.' + authors[0].strip() + '.name') }}{% if authors|length > 1 %} et al.{% endif %} on {{ post.date|dateformat }}
     </li>
   {% endfor %}
   </ul>
