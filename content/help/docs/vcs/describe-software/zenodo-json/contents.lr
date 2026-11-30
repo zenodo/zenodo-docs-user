@@ -41,7 +41,7 @@ step: 4
 ----
 text: Commit the file
 #### docsstep ####
-step: 6
+step: 5
 ----
 text: [Archive the release](../../archive-software/vcs-upload)
 ----

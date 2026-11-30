@@ -7,7 +7,7 @@ menu: /help/docs/vcs
 sort_key: 2
 ---
 body:
-A `CITATION.cff` file can be added to your GitHub or GitLab repository to describe the software after it is preserved in Zenodo.
+A `CITATION.cff` file can be added to your GitHub repository or GitLab project to describe the software after it is preserved in Zenodo.
 
 **Note:** If your repository also contains a `.zenodo.json` file, Zenodo will **only** use the `.zenodo.json` metadata and ignore the `CITATION.cff` entirely. However, we still recommend having a `CITATION.cff` file because GitHub uses it to display a [citation suggestion](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files) on your repository page, making it easier for others to cite your software. Similarly, since [GitLab 19.6](https://docs.gitlab.com/releases/19/gitlab-19-6-released/#citationcff-file-detection), GitLab detects `CITATION.cff` files and shows a link to the file (or an option to add one) on the project overview page.
 

@@ -10,7 +10,7 @@ body:
 
 This guide will walk you through the steps to enable a GitHub repository or GitLab project for integration, ensuring it is properly linked. Once connected, new releases from the repository will be automatically ingested and archived.
 
-As a prerequisite, make sure you have a connected GitHub or GitLab account. Learn here how to connect your account here:
+As a prerequisite, make sure you have a connected GitHub or GitLab account. Learn how to connect your account here:
 
 - [Linking your GitHub/GitLab/ORCID/OpenAIRE account](https://help.zenodo.org/docs/profile/linking-accounts/)
 
@@ -61,7 +61,7 @@ image: enabled_repos.png
 
 text: Enable a GitLab project
 ----
-ref:enable-a-github-repository
+ref:enable-a-gitlab-project
 #### docsstep ####
 step: 1
 ----

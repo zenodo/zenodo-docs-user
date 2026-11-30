@@ -47,7 +47,7 @@ image: accounts.png
 #### docsstep ####
 step: 3
 ----
-text: You will be redirected to the chosen service provider (i.e. EOSC AAI, GitLab, GitHub, ORCID or OpenAIRE) to authenticate on their platform. Once you have successfully authenticated you will be redirected back to Zenodo.
+text: You will be redirected to the chosen service provider (i.e. EOSC AAI, GitHub, GitLab, ORCID or OpenAIRE) to authenticate on their platform. Once you have successfully authenticated you will be redirected back to Zenodo.
 #### docsstep ####
 step: 4
 ----
