@@ -256,9 +256,13 @@ We added a new **My dashboard** which provides easy access to all your content o
 
 #### Download all
 
+!!! warning
+    The "Download all" button has been disabled, due to performance issues and automated traffic abuse. Please download files individually from the record page.
+
 The record landing page now has a button to download all files in one go.
 
 <img src="download-all.png" />
+
 
 #### Web accessibility (A11y)
 
