@@ -10,7 +10,7 @@ Since 2014, Zenodo has had an [integration with GitHub](https://docs.github.com/
 
 We are very excited to expand this feature to GitLab projects, providing a seamless way to archive releases and issue persistent Digital Object Identifiers (DOIs) for users of both GitLab and Zenodo.
 
-<div align="center" style="padding:20px"><img src="/2026/12/01/2026-12-01-gitlab/gitlab.png" width="50%" alt="Zenodo GitLab settings page with enabled projects" /><br/><i>GitLab settings page</i></div>
+<div align="center" style="padding:20px"><img src="/2026/12/01/2026-12-01-gitlab/gitlab.png" width="90%" alt="Zenodo GitLab settings page with enabled projects" /><br/><i>GitLab settings page</i></div>
 
 We have updated our [documentation](https://help.zenodo.org/docs/vcs/) to make it as easy as possible to start using this feature. All you need to do is connect your GitLab account via the [Zenodo settings page](https://zenodo.org/account/settings/vcs/gitlab/) and enable the projects you want to archive.
 
