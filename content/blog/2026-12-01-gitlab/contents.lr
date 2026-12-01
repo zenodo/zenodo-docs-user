@@ -1,0 +1,34 @@
+title: Zenodo now speaks GitLab 🦊
+---
+author: msalazar,ntarocco
+---
+body:
+
+### Automatically archive your software from GitLab.com
+
+Since 2014, Zenodo has had an [integration with GitHub](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content#issuing-a-persistent-identifier-for-your-repository-with-zenodo) that enables researchers to easily archive research software in GitHub into Zenodo. We have now enabled the same archival feature for [GitLab.com](https://gitlab.com), allowing researchers to automate the release of research software directly from their projects.
+
+We are very excited to expand this feature to GitLab projects, providing a seamless way to archive releases and issue persistent Digital Object Identifiers (DOIs) for users of both GitLab and Zenodo.
+
+<div align="center" style="padding:20px"><img src="/2026/12/01/2026-12-01-gitlab/gitlab.png" width="50%" alt="Zenodo GitLab settings page with enabled projects" /><br/><i>GitLab settings page</i></div>
+
+We have updated our [documentation](https://help.zenodo.org/docs/vcs/) to make it as easy as possible to start using this feature. All you need to do is connect your GitLab account via the [Zenodo settings page](https://zenodo.org/account/settings/vcs/gitlab/) and enable the projects you want to archive.
+
+Zenodo archives your project and issues a new DOI each time you create a new GitLab [release](https://docs.gitlab.com/user/project/releases/).
+
+### GitHub users: reauthorize your account
+To support the new GitLab integration, we've updated how Zenodo connects to code platforms. As a result, the next time you use the GitHub integration, GitHub may ask you to reauthorize Zenodo's access again. Just follow the prompt and everything will keep working as before.
+
+**Why the change?** Zenodo now needs permission to see who collaborates on your public repositories, which makes it easier to work together on shared repositories in Zenodo. To enable this change, we’ve removed a permission we no longer need (admin access to repository hooks in public or private repositories), adding instead a permission that limits access to public repositories, reducing Zenodo’s access to your repository settings.
+
+### For InvenioRDM adopters: bring your own GitLab
+If you run your own InvenioRDM repository, you can use the GitLab integration too. It's built into [InvenioRDM](https://inveniosoftware.org/products/rdm/), the open-source platform Zenodo runs on, through the new [Invenio-VCS module](https://github.com/inveniosoftware/invenio-vcs/). Any institution running InvenioRDM can connect it to GitLab.com, to its own self-hosted GitLab instance, or to other version control platforms.
+
+**Acknowledgements:** These features were part of the [European Virtual Institute for Research Software Excellence (EVERSE) project](https://about.zenodo.org/projects/everse/), improving the quality of research software.
+
+**Stay Connected & Informed:**
+- Subscribe to our [newsletter](https://newsletters.zenodo.org/subscription/form).
+- Explore the [updated documentation pages](https://help.zenodo.org/docs/).
+
+---
+date: 2026-12-01
