@@ -35,6 +35,10 @@
     "name": "Julie Hinge",
     "img": "/static/img/authors/jhinge.jpg"
   },
+  "msalazar": {
+    "name": "Maira Salazar",
+    "img": "/static/img/authors/msalazar.jpg"
+  },
   "tsmith": {
     "name": "Tim Smith",
     "img": "/static/img/authors/tsmith.png"
