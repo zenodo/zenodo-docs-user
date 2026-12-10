@@ -30,6 +30,10 @@ These enhancements will guide you towards creating high-quality metadata submiss
 **Learn more about our approach to AI** in [our new dedicated page](https://about.zenodo.org/ai-usage-notice/), which explains how AI is used, how data is processed, and how these checks are applied consistently to all submissions to ensure a fair and harmonised curation process.
 
 ### Archive and preview websites in Zenodo
+
+!!! warning
+    **Update (November 24, 2026):** The WARC/WACZ previewer has been **temporarily disabled** due to a technical issue, and we currently have no estimate for when it will be re-enabled. You can keep uploading WARC/WACZ files in the meantime, they will be displayed again once the previewer is back.
+
 A WARC (Web ARChive) previewer has been enabled in Zenodo. This new feature, developed by our collaboration partners directly in InvenioRDM, allows users to preview and inspect archived web content directly within the repository.
 
 <div align="center" style="padding:20px"><img src="/2026/08/18/2026-08-18-latest-improvements-eor/warc-previewer.png" width="50%" /><br/><i>Web ARChive previewer</i></div>
