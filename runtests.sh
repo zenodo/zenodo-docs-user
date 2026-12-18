@@ -30,6 +30,9 @@ cd ..
 
 mv content/ content_root/
 ln -s content_root/help content
+# configs/atom.ini is only relevant to the blog build: hide
+# it until the blog section builds.
+mv configs/atom.ini configs/atom.ini.disabled
 lektor clean --yes
 lektor build
 rm content
@@ -38,8 +41,13 @@ lektor clean --yes
 lektor build
 rm content
 ln -s content_root/blog content
+mv configs/atom.ini.disabled configs/atom.ini
+# lektor-atom needs [project] url to build the feed's absolute links.
+# Inject it only for this build.
+sed -i '/^\[project\]$/a url = https://blog.zenodo.org' zenodo-docs-user.lektorproject
 lektor clean --yes
 lektor build
+sed -i '\#^url = https://blog.zenodo.org$#d' zenodo-docs-user.lektorproject
 rm content
 
 mv content_root/ content/

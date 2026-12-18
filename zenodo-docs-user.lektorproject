@@ -29,3 +29,6 @@ target = ghpages+ssh://zenodo/about.zenodo.org?cname=about.zenodo.org
 
 [servers.ghpagesblog]
 target = ghpages+ssh://zenodo/blog.zenodo.org?cname=blog.zenodo.org
+
+[packages]
+lektor-atom = 0.4.0
