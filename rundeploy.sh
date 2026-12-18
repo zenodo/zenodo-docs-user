@@ -20,6 +20,8 @@
 # granted to it by virtue of its status as an Intergovernmental Organization or
 # submit itself to any jurisdiction.
 
+set -e
+
 cd databags
 mv navigation.json navigation_local.json
 mv prefix.ini prefix_local.ini
@@ -30,8 +32,17 @@ cd ..
 # Start ssh-agent
 eval $(ssh-agent -s)
 
-# Make sure to kill the ssh-agent process on EXIT
-trap "kill -9 $SSH_AGENT_PID" EXIT
+# Make sure to kill the ssh-agent process and restore
+# configs/atom.ini and zenodo-docs-user.lektorproject on EXIT
+cleanup() {
+  kill -9 "$SSH_AGENT_PID" 2>/dev/null || true
+
+  if [ -f configs/atom.ini.disabled ]; then
+    mv configs/atom.ini.disabled configs/atom.ini
+  fi
+  sed -i '\#^url = https://blog.zenodo.org$#d' zenodo-docs-user.lektorproject
+}
+trap cleanup EXIT
 
 mv content/ content_root/
 ln -s content_root/help content
