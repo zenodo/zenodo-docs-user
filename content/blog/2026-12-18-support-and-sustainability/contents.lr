@@ -1,0 +1,68 @@
+title: Zenodo support and long-term sustainability
+---
+author: ntarocco,aioannidis,lgugliel
+---
+body:
+
+Since its launch in 2013, Zenodo has become a home for research from every field, and its use has grown faster than ever this year. It shows how much the research community relies on Zenodo. Yet the service is run by a team of about half a dozen people, and this growth is putting real pressure on them, and on our support in particular.
+
+If you have contacted us recently, you may be waiting several weeks for an answer, and we are sorry for that. In this post, we explain why this is happening, what we are doing about it, and what it means for Zenodo in the long term.
+
+### Support requests have grown fast
+
+In 2025, a typical month brought about 700 support requests. This year, more than 900.
+
+Since October, the numbers have jumped. In October 2025, we received about 800 requests. In October 2026, about 1,300.
+
+<div align="center" style="padding:20px"><img src="/2026/12/18/2026-12-18-support-and-sustainability/support-tickets.jpg" width="70%" alt="Zenodo support system, tickets created per month in 2025 and 2026" /><br/><i>Zenodo support system, tickets created per month · approximate values read from the 2025 and 2026 charts</i></div>
+
+### Where the growth comes from
+
+Zenodo's popularity keeps growing. Around 50 new accounts are created every hour, and each one can bring new uploads, questions and support requests.
+
+That popularity also brings a more diverse range of content. Alongside the research Zenodo was built for, we now see bulk, automated uploads without a verifiable basis in research conducted by humans.
+
+These accounts generate many support requests, and every hour spent on them is an hour not spent helping researchers.
+
+To protect the service, we have tightened our automatic safeguards against this kind of traffic. Occasionally they also block genuine users, who then have to contact us to regain access. In November, a one-off technical change on our side also temporarily added to the number of tickets.
+
+### What we are changing
+
+We are constantly improving Zenodo's infrastructure, and more will come in 2027, with infrastructure upgrades and better handling of the growing traffic.
+
+Over the coming months, we will introduce changes to how accounts and uploads work on Zenodo, so that the service stays focused on the research community it was built for.
+
+Other open repositories face the same pressure, and we are learning from how they have responded. Getting these changes right will take time, and we will keep you informed as they take shape.
+
+### How users can help
+
+While we work through the backlog, you can help keep the queue moving:
+
+- Check our FAQ and documentation before opening a ticket.
+- Reply in your existing ticket instead of opening a new one: a new ticket goes to the back of the queue.
+- Bear with us while we work through the backlog.
+
+### Sustaining Zenodo
+
+Since 2013, Zenodo has given any researcher, in any field, a free and trusted place to share and preserve their work. Researchers use it to meet funder requirements, it hosts the [Open Research Repository](https://zenodo.org/communities/eu) on behalf of the European Commission, and it is part of the NIH's [Generalist Repository Ecosystem Initiative](https://datascience.nih.gov/exploring-generalist-repository-nih-funded-data).
+
+Researchers share everything on Zenodo, from the [IPCC's climate scenarios](https://doi.org/10.5281/zenodo.5886911), [gravitational-wave data from LIGO and Virgo](https://doi.org/10.5281/zenodo.5546662) and [radar data on liquid water beneath the ice of Mars](https://doi.org/10.5281/zenodo.1285179), to a [corpus for music separation](https://doi.org/10.5281/zenodo.1117372), a [database of weeds in French and UK farmland](https://doi.org/10.5281/zenodo.1112341) and [pandas](https://doi.org/10.5281/zenodo.3509134), a data analysis library used across science.
+
+When Zenodo struggles, this whole range of research feels it.
+
+The support backlog is a symptom of a deeper issue: the way Zenodo is staffed has not kept pace with the way it is used.
+
+Zenodo is backed by CERN, which hosts the service and covers the costs of its infrastructure. The same half a dozen people handle Zenodo's development, operations, collaborations and support. Most of those positions rely on external funding, through projects and donations. There is no dedicated support team: the same engineers who build and run the platform also answer users' questions, taking turns to handle support one week at a time.
+
+This model has kept Zenodo running for years, but it is now reaching its limits. We want to reassure our community that this is not a question of Zenodo's future: CERN remains committed to Zenodo and its mission. Rather, it is about finding a more sustainable way to support its continued growth and ensure it remains a reliable home for research outputs for years to come.
+
+**If your organisation relies on Zenodo and would like to help, please [get in touch with us](https://zenodo.org/support?category=partnerships). You can also help by spreading the word: share this post with colleagues, institutions and funders who rely on Zenodo.**
+
+Thank you for being part of Zenodo.
+
+<hr />
+
+**Support Zenodo** — You can help sustain Zenodo by donating to the [CERN & Society Foundation](https://donate.cernandsocietyfoundation.cern/zenodo/~my-donation). For more information see [zenodo.org/donate](https://zenodo.org/donate) or reach out directly to our Partnerships & Fundraising colleagues ([donorcare@csf.cern.ch](mailto:donorcare@csf.cern.ch)) if you have any doubts about the donation process.
+
+---
+date: 2026-12-18
