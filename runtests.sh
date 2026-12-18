@@ -21,15 +21,51 @@
 # submit itself to any jurisdiction.
 
 set -e
-cd databags
-mv navigation.json navigation_local.json
-mv prefix.ini prefix_local.ini
-ln -s navigation_deploy.json navigation.json
-ln -s prefix_deploy.ini prefix.ini
-cd ..
+
+# Restore every temporary filesystem change on any exit, including when
+# the run failed partway through making one of those changes.
+cleanup() {
+  local status=$?
+
+  if [ -d content_root ]; then
+    rm -f content
+    mv content_root content || status=1
+  fi
+
+  if [ -f configs/atom.ini.disabled ]; then
+    mv configs/atom.ini.disabled configs/atom.ini || status=1
+  fi
+  sed -i '\#^url = https://blog.zenodo.org$#d' zenodo-docs-user.lektorproject || status=1
+
+  (
+    cd databags
+    if [ -f navigation_local.json ]; then
+      rm -f navigation.json
+      mv navigation_local.json navigation.json
+    fi
+    if [ -f prefix_local.ini ]; then
+      rm -f prefix.ini
+      mv prefix_local.ini prefix.ini
+    fi
+  ) || status=1
+
+  return $status
+}
+trap cleanup EXIT
+
+(
+  cd databags
+  mv navigation.json navigation_local.json
+  mv prefix.ini prefix_local.ini
+  ln -s navigation_deploy.json navigation.json
+  ln -s prefix_deploy.ini prefix.ini
+)
 
 mv content/ content_root/
 ln -s content_root/help content
+# configs/atom.ini is only relevant to the blog build: hide
+# it until the blog section builds.
+mv configs/atom.ini configs/atom.ini.disabled
 lektor clean --yes
 lektor build
 rm content
@@ -38,12 +74,13 @@ lektor clean --yes
 lektor build
 rm content
 ln -s content_root/blog content
+mv configs/atom.ini.disabled configs/atom.ini
+# lektor-atom needs [project] url to build the feed's absolute links.
+# Inject it only for this build.
+sed -i '/^\[project\]$/a url = https://blog.zenodo.org' zenodo-docs-user.lektorproject
 lektor clean --yes
 lektor build
+sed -i '\#^url = https://blog.zenodo.org$#d' zenodo-docs-user.lektorproject
 rm content
 
-mv content_root/ content/
-rm databags/navigation.json
-rm databags/prefix.ini
-mv databags/navigation_local.json databags/navigation.json
-mv databags/prefix_local.ini databags/prefix.ini
+# content/content_root and the databags swap are restored by cleanup()

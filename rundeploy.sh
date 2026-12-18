@@ -20,6 +20,8 @@
 # granted to it by virtue of its status as an Intergovernmental Organization or
 # submit itself to any jurisdiction.
 
+set -e
+
 cd databags
 mv navigation.json navigation_local.json
 mv prefix.ini prefix_local.ini
@@ -30,11 +32,24 @@ cd ..
 # Start ssh-agent
 eval $(ssh-agent -s)
 
-# Make sure to kill the ssh-agent process on EXIT
-trap "kill -9 $SSH_AGENT_PID" EXIT
+# Make sure to kill the ssh-agent process and restore
+# configs/atom.ini and zenodo-docs-user.lektorproject on EXIT
+cleanup() {
+  kill -9 "$SSH_AGENT_PID" 2>/dev/null || true
+
+  if [ -f configs/atom.ini.disabled ]; then
+    mv configs/atom.ini.disabled configs/atom.ini
+  fi
+  sed -i '\#^url = https://blog.zenodo.org$#d' zenodo-docs-user.lektorproject
+}
+trap cleanup EXIT
 
 mv content/ content_root/
 ln -s content_root/help content
+
+# configs/atom.ini is only relevant to the blog build: hide
+# it until the blog section builds.
+mv configs/atom.ini configs/atom.ini.disabled
 
 # Setup and build help pages
 ssh-add -D
@@ -59,8 +74,13 @@ rm content
 ssh-add -D
 ssh-add - <<< "${BLOG_SSH_PRIVATE_KEY}"
 ln -s content_root/blog content
+mv configs/atom.ini.disabled configs/atom.ini
+# lektor-atom needs [project] url to build the feed's absolute links.
+# Inject it only for this build
+sed -i '/^\[project\]$/a url = https://blog.zenodo.org' zenodo-docs-user.lektorproject
 lektor clean --yes
 lektor build
+sed -i '\#^url = https://blog.zenodo.org$#d' zenodo-docs-user.lektorproject
 lektor deploy ghpagesblog
 rm content
 
